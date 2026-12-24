@@ -13,7 +13,7 @@ Return *the number of bulbs that are on after `n` rounds*.
  
 
 Original
-C++
+Python3
  **Example 1:** 
 
 ```
@@ -50,21 +50,15 @@ Output: 1
 
 ## Solution
 
-**Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 7.8 MB  
-**Submitted:** 2026-12-24T17:34:11.453Z  
+**Language:** Python  
+**Runtime:** 1 ms (beats 5.40%)  
+**Memory:** 19.1 MB (beats 81.28%)  
+**Submitted:** 2026-12-24T17:34:55.208Z  
 
-```cpp
+```py
 class Solution:
     def bulbSwitch(self, n: int) -> int:
-        bulbs = [False] * (n + 1)
-
-        for r in range(1, n + 1):
-            for i in range(r, n + 1, r):
-                bulbs[i] = not bulbs[i]
-
-        return sum(bulbs)
+                return int(n**(1/2))
 ```
 
 ---
